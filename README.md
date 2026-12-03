@@ -1,6 +1,8 @@
 <p align="center"><img src="assets/banner.svg" alt="BiblioNova. Fourteen digital services of a university library" width="100%"></p>
 
-Fourteen digital services and tools of a university library, documented in three fronts. Each sheet separates what was seen, what is declared and what is left to check.
+**English** — Fourteen digital services and tools of a university library, documented in three fronts. Each sheet separates what was seen, what is declared and what is left to check.
+
+**Español** — Catorce servicios y herramientas digitales de una biblioteca universitaria, documentados en tres frentes. Cada ficha separa lo que se vio, lo que se declara y lo que falta comprobar. Cada repositorio trae sus fichas en inglés (`README.md`) y en español (`README.es.md`).
 
 <p align="center"><img src="assets/divider.svg" alt="" width="100%"></p>
 
